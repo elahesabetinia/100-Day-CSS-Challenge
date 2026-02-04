@@ -1,0 +1,103 @@
+:root {
+    /* you can change colors , box shadows , border radius and text color */
+  --primary: darkblue;
+  --secondary: palegreen;
+  --white: #fff;
+  --shadow: 0 0 13px 0 rgba(7, 45, 9, 0.8);
+  --frame-shadow: 1px 2px 10px 0 rgba(7, 78, 9, 0.8);
+  --radius: 3px;
+}
+* {
+  box-sizing: border-box;
+}
+.frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  transform: translate(-50%, -50%);
+  border-radius: 2px;
+  box-shadow: var(--frame-shadow);
+  background: linear-gradient(to left top ,var(--primary), var(--secondary));
+  font-family: 'Courier New', Courier, monospace;
+  color: var(--white);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.center {
+  position: absolute;
+  top: 50.8%;
+  left: 50.5%;
+  transform: translate(-50%, -50%);
+}
+
+.number {
+  position: relative;
+  height: 100px;
+  width: 200px;
+}
+
+/* Number One Parts */
+.one-one,
+.one-two {
+  position: absolute;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.one-one {
+  z-index: 1;
+  top: 0;
+  left: -16px;
+  height: 40px;
+  width: 20px;
+  transform: rotate(50deg);
+}
+
+.one-two {
+  z-index: 10;
+  top: 0;
+  left: 0;
+  height: 100px;
+  width: 24px;
+}
+.zero-one,
+.zero-two {
+  position: absolute;
+  z-index: 8;
+  top: 0;
+  left: 17px;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  border: 24px solid var(--white);
+  box-shadow: var(--shadow);
+}
+
+.zero-two {
+  z-index: 6;
+  left: 100px;
+}
+.big,
+.small {
+  position: relative;
+  z-index: 20;
+  display: block;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.big {
+  margin-top: 6px;
+  font-size: 5.125rem; /* 82px */
+  line-height: 4.375rem; /* 70px - adjusted from 60px for better proportion */
+}
+
+.small {
+  font-size: 1.4375rem; /* 23px */
+  line-height: 1.25rem; /* 20px */
+  letter-spacing: 0.04em;
+}
